@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v1",
+  "name": "anatomyAtlas-skin-torso",
+  "domain": "anatomy",
+  "fiction": false,
+  "quality_profile": "exhibit",
+  "entry_source": "source/skin_torso.vibe",
+  "manifest": "manifest.q42.yaml"
+}
