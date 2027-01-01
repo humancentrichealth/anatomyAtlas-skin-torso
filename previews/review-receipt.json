@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.5830687880516052,
+      0.9632214903831482,
+      0.33189988136291504
+    ],
+    "bounds_min": [
+      -0.6189602613449097,
+      -0.998458206653595,
+      -0.3642333447933197
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.3917994499206543,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.01794573664665222,
+      -0.01761835813522339,
+      -0.01616673171520233
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 25,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.3917994499206543,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 119996,
+    "vertex_count": 60000,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1090880,
+    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-skin-torso\\dist\\skin-torso-hero-v2-emf.10d",
+    "sha256": "615772269e583e480d0418410b3d72353f36dbcdfebe69aeb03b345fcf1486de"
+  },
+  "textures": {
+    "asset_key": "inputs/skin-torso-hero-v2-emf.10d",
+    "auto_discovered": false,
+    "hmc_path": "C:\\github\\humancentrichealth\\anatomyAtlas-skin-torso\\dist\\skin-torso-hero-v2.hmc",
+    "hmc_sha256": "39a8c56658c7225950324e784a7fec111e9630afe030571b2374beda373f9288",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 4819867,
+      "camera_distance_applied": 3.3917994499206543,
+      "camera_distance_requested": 3.3917994499206543,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.01794573664665222,
+        -0.01761835813522339,
+        -0.01616673171520233
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "2e822e964d7c9c131d160a3918a671f8659a374706cc0a33d2d73442067e15df",
+      "width": 2048
+    },
+    {
+      "bytes": 4779381,
+      "camera_distance_applied": 3.3917994499206543,
+      "camera_distance_requested": 3.3917994499206543,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.01794573664665222,
+        -0.01761835813522339,
+        -0.01616673171520233
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "c1f178711a7552d94cd8791deeb72d6555351fa840e5336136ce078c1fd2c3e2",
+      "width": 2048
+    },
+    {
+      "bytes": 4825221,
+      "camera_distance_applied": 3.3917994499206543,
+      "camera_distance_requested": 3.3917994499206543,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.01794573664665222,
+        -0.01761835813522339,
+        -0.01616673171520233
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "b5ce5afa7f7e51b6271acc693a8ab12195dff3dc00b1c2230626454d8bf03f8b",
+      "width": 2048
+    }
+  ]
+}
